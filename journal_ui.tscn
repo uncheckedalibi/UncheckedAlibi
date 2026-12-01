@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cjm268rslthi7"]
+
+[ext_resource type="Script" uid="uid://bdi7bh36dtt4m" path="res://journal_ui.gd" id="1_rvobh"]
+[ext_resource type="Texture2D" uid="uid://b1os7v8vgewan" path="res://Assets/journal.png.PNG" id="2_l8k0d"]
+
+[node name="JournalUI" type="CanvasLayer" unique_id=1156234343]
+layer = 2
+script = ExtResource("1_rvobh")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=413550354]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -445.0
+offset_top = -274.0
+offset_right = 455.0
+offset_bottom = 276.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_l8k0d")
+metadata/_edit_use_anchors_ = true

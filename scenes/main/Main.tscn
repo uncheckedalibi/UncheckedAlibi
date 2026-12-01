@@ -1,7 +1,9 @@
 [gd_scene format=3 uid="uid://dtf1fv41u4ta8"]
 
 [ext_resource type="PackedScene" uid="uid://ct46uu470d7fr" path="res://scenes/Player/player.tscn" id="1_u1xfj"]
+[ext_resource type="PackedScene" uid="uid://c13bq6btn4t47" path="res://scenes/Player/ui_that_tells_you_stuff_layer.tscn" id="2_gyg6b"]
 [ext_resource type="Script" uid="uid://dev60frafcqsh" path="res://scenes/main/test_interactive.gd" id="2_nha0i"]
+[ext_resource type="PackedScene" uid="uid://cjm268rslthi7" path="res://journal_ui.tscn" id="3_q24mn"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_a6y01"]
 
@@ -88,3 +90,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.112784624, 1.1517023, 2.20
 visible = false
 billboard = 1
 text = "Press E to interact"
+
+[node name="JournalUI" parent="." unique_id=1714659080 instance=ExtResource("3_q24mn")]
+
+[node name="UIThatTellsYouStuffLayer" parent="." unique_id=1079168480 instance=ExtResource("2_gyg6b")]
