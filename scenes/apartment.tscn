@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://b3qtvmhpnb8ii"]
+
+[ext_resource type="PackedScene" uid="uid://c4dpu5dr47rpd" path="res://Assets/ApartmentFurnished.fbx" id="1_pkwu2"]
+[ext_resource type="PackedScene" uid="uid://ct46uu470d7fr" path="res://scenes/Player/player.tscn" id="2_jq6rh"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a6y01"]
+size = Vector3(8.996826, 0.16821289, 9.928711)
+
+[node name="Apartment" type="Node3D" unique_id=812408845]
+
+[node name="Player" parent="." unique_id=1239060641 instance=ExtResource("2_jq6rh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5512218, 1.0339309, -0.051204205)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1880900981]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=552262068]
+transform = Transform3D(1, 0, 0, 0, 0.99999994, 0, 0, 0, 1, 3.7381768, 0.08303806, -2.9421678)
+shape = SubResource("BoxShape3D_a6y01")
+
+[node name="ApartmentFurnished" parent="." unique_id=1848668424 instance=ExtResource("1_pkwu2")]
+transform = Transform3D(1.4, 0, 0, 0, 1.4, 0, 0, 0, 1.4, 0, 0, 0)
+
+[node name="AptKitchenLight" type="OmniLight3D" parent="." unique_id=1568377161]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7457936, 2.9545395, -1.1135973)
+light_color = Color(0.8172927, 0.6220266, 0.28392467, 1)
+light_energy = 4.01
+light_size = 0.515
+omni_range = 6.5
+
+[node name="AptDiningLight" type="OmniLight3D" parent="." unique_id=1386526655]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.9251866, 2.6908693, 0.7480186)
+light_color = Color(0.8172927, 0.6220266, 0.28392467, 1)
+light_energy = 1.5
+light_size = 0.505
+omni_range = 6.75
+
+[node name="AptBedroomLight" type="OmniLight3D" parent="." unique_id=129234306]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.706123, 2.6908693, -4.5767508)
+light_color = Color(0.8172927, 0.6220266, 0.28392467, 1)
+light_energy = 2.45
+light_size = 0.505
+omni_range = 7.42
+
+[node name="AptBathroomLight" type="OmniLight3D" parent="." unique_id=748230880]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8359354, 2.844716, -5.6614184)
+light_color = Color(0.79848075, 0.8943897, 0.9577804, 1)
+light_energy = 1.342
+shadow_enabled = true
+distance_fade_enabled = true
+omni_range = 4.36
