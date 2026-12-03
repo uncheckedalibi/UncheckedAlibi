@@ -22,9 +22,13 @@
 <h2>Meet the Team</h2>
 
 <ul>
-  <li><strong>Kamryn Furuichi</strong> - Programming / Scripting</li>
+  <li><strong>Kamryn Furuichi</strong> - Lead Programming / Scripting</li>
+  <li><strong>Mason Tsai</strong> - Programming / Scripting</li>
+  <li><strong>Heather Choi</strong> - Programming Intern</li>
+  <li><strong>Conan Khong</strong> - Programming Intern</li>
   <li><strong>Saya Nagae</strong> - 3D Environment Art</li>
   <li><strong>Katherine Yao</strong> - 3D Character Modeling / Rigging</li>
+  <li><strong>Aidan Woo</strong> - 2D Art & Animation Intern</li>
   <li><strong>Ayaka Yamanoshita</strong> - Music / SFX Production, 3D Art / Programming Support</li>
 </ul>
 
