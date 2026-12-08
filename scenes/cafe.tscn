@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://btkrc0naphxpj"]
+
+[ext_resource type="PackedScene" uid="uid://cblo1atk3ji6b" path="res://Assets/Day3CafeFurnished.fbx" id="1_a6vgn"]
+[ext_resource type="PackedScene" uid="uid://ct46uu470d7fr" path="res://scenes/Player/player.tscn" id="2_de0wi"]
+
+[sub_resource type="Sky" id="Sky_klfcy"]
+
+[sub_resource type="Environment" id="Environment_a6y01"]
+sky = SubResource("Sky_klfcy")
+ambient_light_source = 3
+ambient_light_color = Color(0.23314413, 0.26737225, 0.5792373, 1)
+
+[node name="Cafe" type="Node3D" unique_id=786255083]
+
+[node name="Day3CafeFurnished" parent="." unique_id=1960569522 instance=ExtResource("1_a6vgn")]
+transform = Transform3D(1.4, 0, 0, 0, 1.4, 0, 0, 0, 1.4, 0, 0, 0)
+
+[node name="Player" parent="." unique_id=1239060641 instance=ExtResource("2_de0wi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.0712404, 1.1651537, -5.0469117)
+
+[node name="CashierLight1" type="OmniLight3D" parent="." unique_id=1448007315]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3633789, 2.5512936, -4.5115166)
+light_color = Color(0.9999998, 0.73125815, 0.4591092, 1)
+light_energy = 2.75
+light_size = 0.455
+omni_range = 9.662
+omni_attenuation = 0.75
+
+[node name="CashierLight2" type="OmniLight3D" parent="." unique_id=283323600]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.6725426, 2.5512936, -4.5115166)
+light_color = Color(0.9999998, 0.73125815, 0.4591092, 1)
+light_energy = 2.75
+light_size = 0.455
+omni_range = 9.662
+omni_attenuation = 0.75
+
+[node name="TableLight1" type="OmniLight3D" parent="." unique_id=280171396]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.303396, 2.5512936, -4.5115166)
+light_color = Color(1, 0.6666667, 0.32941177, 1)
+light_energy = 2.75
+light_size = 0.455
+omni_range = 6.0
+
+[node name="TableLight2" type="OmniLight3D" parent="." unique_id=1564082432]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.358519, 2.5512936, -4.5115166)
+light_color = Color(1, 0.6666667, 0.32941177, 1)
+light_energy = 2.75
+light_size = 0.455
+omni_range = 6.0
+
+[node name="TableLight3" type="OmniLight3D" parent="." unique_id=1323539434]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.446793, 2.5512936, -4.5115166)
+light_color = Color(1, 0.6666667, 0.32941177, 1)
+light_energy = 2.75
+light_size = 0.455
+omni_range = 6.0
+
+[node name="LampAreaLight1" type="AreaLight3D" parent="." unique_id=1630048367]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.519874, 1.6006279, -0.18960822)
+light_color = Color(1, 0.6666667, 0.32941177, 1)
+light_energy = 3.0
+area_attenuation = 1.2
+area_size = Vector2(1, 0.82980776)
+
+[node name="LampLightBulb1" type="OmniLight3D" parent="LampAreaLight1" unique_id=996422159]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0031414032, -0.17622387, 0.037736535)
+light_color = Color(1, 0.6666667, 0.32941177, 1)
+light_energy = 0.2
+light_size = 0.455
+omni_range = 1.25
+
+[node name="LampAreaLight2" type="AreaLight3D" parent="." unique_id=1263390139]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.785653, 1.6006279, -0.18960822)
+light_color = Color(1, 0.6666667, 0.32941177, 1)
+light_energy = 3.0
+area_attenuation = 1.2
+area_size = Vector2(1, 0.82980776)
+
+[node name="LampLightBulb2" type="OmniLight3D" parent="LampAreaLight2" unique_id=1058253879]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0011882782, -0.18859303, 0.037736535)
+light_color = Color(1, 0.6666667, 0.32941177, 1)
+light_energy = 0.2
+light_size = 0.455
+omni_range = 1.25
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=59802480]
+environment = SubResource("Environment_a6y01")

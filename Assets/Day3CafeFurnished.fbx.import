@@ -39,7 +39,105 @@ import_script/path=""
 materials/extract=0
 materials/extract_format=0
 materials/extract_path=""
-_subresources={}
+_subresources={
+"nodes": {
+"PATH:Day3Cafe2 v1/Body1": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Door_Group/DoorFrame": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:LC_051_cafe_stool": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:LC_051_cafe_stool_001": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:LC_051_cafe_stool_002": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:LC_053_square_table": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:LC_053_square_table_001": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:LC_053_square_table_002": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:LC_053_square_table_003": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:LC_054_dining_chair": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:LC_054_dining_chair_001": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:LC_054_dining_chair_002": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:LC_054_dining_chair_003": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:LC_054_dining_chair_004": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:LC_054_dining_chair_005": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:LC_058_service_counter": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:LC_058_service_counter_001": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:LC_058_service_counter_002": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:LC_058_service_counter_003": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:LC_059_open_shelving": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:LC_061_fridge": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:LC_070_sink_unit": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:LC_080_menu_board": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Light": {
+"import/skip_import": true
+}
+}
+}
 fbx/importer=0
 fbx/allow_geometry_helper_nodes=false
 fbx/embedded_image_handling=1

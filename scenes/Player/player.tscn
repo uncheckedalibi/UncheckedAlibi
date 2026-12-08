@@ -7,6 +7,7 @@
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_klfcy"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_a6y01"]
+radius = 0.32177734
 
 [node name="Player" type="CharacterBody3D" unique_id=1239060641]
 script = ExtResource("1_cyojo")

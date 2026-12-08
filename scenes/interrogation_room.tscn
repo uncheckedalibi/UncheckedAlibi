@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cf5nkid3lf3o0"]
+
+[ext_resource type="PackedScene" uid="uid://cuxv5mihhxt3u" path="res://Assets/InterrogationFurnished.fbx" id="1_qxs81"]
+[ext_resource type="PackedScene" uid="uid://ct46uu470d7fr" path="res://scenes/Player/player.tscn" id="2_8qb8f"]
+
+[node name="InterrogationRoom" type="Node3D" unique_id=181052244]
+
+[node name="InterrogationFurnished" parent="." unique_id=953004809 instance=ExtResource("1_qxs81")]
+transform = Transform3D(1.4, 0, 0, 0, 1.4, 0, 0, 0, 1.4, 0, 0, 0)
+
+[node name="Player" parent="." unique_id=1239060641 instance=ExtResource("2_8qb8f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7372217, 1.0000011, 0.3557521)
+
+[node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=358767160]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -0.4073328, 2.5032446, -0.00020492077)
+light_energy = 5.436
+shadow_enabled = true
+spot_range = 6.402
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1812763291]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.40952742, 2.495942, 0)
+light_energy = 1.417
+omni_range = 1.233
