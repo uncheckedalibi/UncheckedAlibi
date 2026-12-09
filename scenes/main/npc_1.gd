@@ -15,6 +15,10 @@ var player_in_range: bool = false
 var is_talking: bool = false
 var current_line: int = 0
 
+#small thing: when you click e while you're in both
+#item (the stationary sphere) and npc's hitbox
+#you trigger both so might want to fix that.
+#idk how yet
 func _on_area_3d_body_entered(body: Node3D) -> void:
 	if body.is_in_group("player"):
 		player_in_range = true
