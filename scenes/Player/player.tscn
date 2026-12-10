@@ -8,7 +8,7 @@
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_a6y01"]
 
-[node name="Player" type="CharacterBody3D" unique_id=1239060641]
+[node name="Player" type="CharacterBody3D" unique_id=1239060641 groups=["player"]]
 script = ExtResource("1_cyojo")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2091652112]

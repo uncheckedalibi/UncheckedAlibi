@@ -101,3 +101,11 @@ func _hide_old_label():
 	if last_hovered_label and is_instance_valid(last_hovered_label):
 		last_hovered_label.visible = false
 	last_hovered_label = null
+
+
+func _on_npc_1_dialogue_started() -> void:
+	pass # Replace with function body.
+
+
+func _on_npc_1_dialogue_ended() -> void:
+	pass # Replace with function body.
