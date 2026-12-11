@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://b70not6mce3mq"]
+
+[ext_resource type="Script" uid="uid://d3l8vb8ye1057" path="res://main_menu.gd" id="1_fu7sn"]
+[ext_resource type="FontFile" uid="uid://cd44brf710yqq" path="res://Special_Elite/SpecialElite-Regular.ttf" id="2_jix8l"]
+[ext_resource type="FontFile" uid="uid://km7x38y6dmfd" path="res://Fira_Code/FiraCode-VariableFont_wght.ttf" id="3_glbon"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_284jt"]
+bg_color = Color(0.28235295, 0.2627451, 0.38431373, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_b24j7"]
+bg_color = Color(0.28235295, 0.2627451, 0.38431373, 1)
+
+[node name="MainMenu" type="Control" unique_id=1684468793]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_fu7sn")
+first_level_scene = "uid://dtf1fv41u4ta8"
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1836331192]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.87058824, 0.85490197, 0.84705883, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=852591188]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -309.0
+offset_top = -67.0
+offset_right = 309.0
+offset_bottom = 67.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 10
+
+[node name="TitleLabel" type="Label" parent="VBoxContainer" unique_id=959441779]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jix8l")
+theme_override_font_sizes/font_size = 80
+text = "Unchecked Alibi"
+
+[node name="PlayButton" type="Button" parent="VBoxContainer" unique_id=668928980]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_glbon")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_284jt")
+text = "Play"
+
+[node name="QuitButton" type="Button" parent="VBoxContainer" unique_id=1066514351]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_glbon")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_b24j7")
+text = "Quit"
+
+[connection signal="pressed" from="VBoxContainer/PlayButton" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/QuitButton" to="." method="_on_quit_button_pressed"]
