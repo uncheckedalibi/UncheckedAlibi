@@ -4,6 +4,14 @@ signal dialogue_started
 signal dialogue_ended
 
 @export var npc_name: String = "Guard"
+var dialogue_font: Font = preload("res://Fira_Code/FiraCode-VariableFont_wght.ttf")
+@export var dialogue_font_size: int = 16
+
+# Footstep settings
+@export var step_distance: float = 1.5
+@onready var footstep_player: AudioStreamPlayer3D = get_node_or_null("AudioStreamPlayer3D")
+var distance_walked: float = 0.0
+var last_position: Vector3
 
 # Conversation tree: "step_id": { "text": "NPC line", "choices": { "Button Text": "next_step_id" } }
 var dialogue_tree: Dictionary = {
@@ -38,6 +46,25 @@ var dialogue_tree: Dictionary = {
 
 var player_in_range: bool = false
 var is_talking: bool = false
+
+func _ready() -> void:
+	last_position = global_position
+
+func _physics_process(_delta: float) -> void:
+	# Track distance moved while patrolling (and not talking)
+	if not is_talking:
+		var moved = global_position.distance_to(last_position)
+		if moved > 0.001:
+			distance_walked += moved
+			if distance_walked >= step_distance:
+				play_footstep()
+				distance_walked = 0.0
+	last_position = global_position
+
+func play_footstep() -> void:
+	if footstep_player:
+		footstep_player.pitch_scale = randf_range(0.9, 1.1)
+		footstep_player.play()
 
 func _on_area_3d_body_entered(body: Node3D) -> void:
 	if body.is_in_group("player"):
@@ -86,9 +113,13 @@ func show_node(node_id: String) -> void:
 		var btn = Button.new()
 		btn.text = button_text
 		btn.alignment = HORIZONTAL_ALIGNMENT_LEFT
+		if dialogue_font:
+			btn.add_theme_font_override("font", dialogue_font)
+		btn.add_theme_font_size_override("font_size", dialogue_font_size)
 		var next_id = choices[button_text]
 		btn.pressed.connect(func(): show_node(next_id))
 		choices_container.add_child(btn)
+		
 
 func end_dialogue() -> void:
 	if is_talking:

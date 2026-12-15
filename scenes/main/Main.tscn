@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://ct46uu470d7fr" path="res://scenes/Player/player.tscn" id="1_u1xfj"]
 [ext_resource type="Script" uid="uid://dev60frafcqsh" path="res://scenes/main/test_interactive.gd" id="2_nha0i"]
+[ext_resource type="FontFile" uid="uid://km7x38y6dmfd" path="res://Fira_Code/FiraCode-VariableFont_wght.ttf" id="3_dc040"]
 [ext_resource type="Script" uid="uid://bigv56e2mmr1n" path="res://scenes/main/path_follow_3d.gd" id="3_gyg6b"]
 [ext_resource type="PackedScene" uid="uid://dpe7srsgpe6ka" path="res://scenes/main/npc_1.tscn" id="4_dc040"]
 
@@ -78,6 +79,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.112784624, 1.1517023, 2.20
 visible = false
 billboard = 1
 text = "Press E to interact"
+font = ExtResource("3_dc040")
 
 [node name="TestInteractive2" type="StaticBody3D" parent="." unique_id=857489633]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.558319, 0.019846201, 0)
@@ -98,6 +100,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.112784624, 1.1517023, 2.20
 visible = false
 billboard = 1
 text = "Press E to interact"
+font = ExtResource("3_dc040")
 
 [node name="Path3D" type="Path3D" parent="." unique_id=117989476]
 curve = SubResource("Curve3D_1rhdn")

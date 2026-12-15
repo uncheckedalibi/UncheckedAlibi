@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://b70not6mce3mq"]
 
 [ext_resource type="Script" uid="uid://d3l8vb8ye1057" path="res://main_menu.gd" id="1_fu7sn"]
+[ext_resource type="AudioStream" uid="uid://dyra83wufgh1h" path="res://title_music.wav.wav" id="2_glbon"]
 [ext_resource type="FontFile" uid="uid://cd44brf710yqq" path="res://Special_Elite/SpecialElite-Regular.ttf" id="2_jix8l"]
 [ext_resource type="FontFile" uid="uid://km7x38y6dmfd" path="res://Fira_Code/FiraCode-VariableFont_wght.ttf" id="3_glbon"]
 
@@ -19,6 +20,10 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_fu7sn")
 first_level_scene = "uid://dtf1fv41u4ta8"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=825130565]
+stream = ExtResource("2_glbon")
+autoplay = true
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1836331192]
 layout_mode = 1
