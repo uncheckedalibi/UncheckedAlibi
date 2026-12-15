@@ -4,6 +4,8 @@ signal dialogue_started
 signal dialogue_ended
 
 @export var npc_name: String = "Guard"
+var dialogue_font: Font = preload("res://Fira_Code/FiraCode-VariableFont_wght.ttf")
+@export var dialogue_font_size: int = 16
 
 # Conversation tree: "step_id": { "text": "NPC line", "choices": { "Button Text": "next_step_id" } }
 var dialogue_tree: Dictionary = {
@@ -86,9 +88,13 @@ func show_node(node_id: String) -> void:
 		var btn = Button.new()
 		btn.text = button_text
 		btn.alignment = HORIZONTAL_ALIGNMENT_LEFT
+		if dialogue_font:
+			btn.add_theme_font_override("font", dialogue_font)
+		btn.add_theme_font_size_override("font_size", dialogue_font_size)
 		var next_id = choices[button_text]
 		btn.pressed.connect(func(): show_node(next_id))
 		choices_container.add_child(btn)
+		
 
 func end_dialogue() -> void:
 	if is_talking:

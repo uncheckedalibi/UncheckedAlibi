@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://dpe7srsgpe6ka"]
 
 [ext_resource type="Script" uid="uid://cvu2anat47tow" path="res://scenes/main/npc_1.gd" id="1_33xwy"]
+[ext_resource type="FontFile" uid="uid://km7x38y6dmfd" path="res://Fira_Code/FiraCode-VariableFont_wght.ttf" id="2_q4l45"]
+[ext_resource type="FontFile" uid="uid://cd44brf710yqq" path="res://Special_Elite/SpecialElite-Regular.ttf" id="3_n0fau"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_1rhdn"]
 radius = 0.50878906
@@ -26,6 +28,7 @@ mesh = SubResource("CapsuleMesh_bruiv")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.1987922, 0)
 visible = false
 billboard = 1
+font = ExtResource("2_q4l45")
 autowrap_mode = 2
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1697430950]
@@ -52,9 +55,11 @@ layout_mode = 2
 
 [node name="NameLabel" type="Label" parent="CanvasLayer/DialogueBox/MarginContainer/VBoxContainer" unique_id=1042338159]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("3_n0fau")
 
 [node name="DialogueText" type="Label" parent="CanvasLayer/DialogueBox/MarginContainer/VBoxContainer" unique_id=1333255050]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("2_q4l45")
 
 [node name="ChoicesContainer" type="VBoxContainer" parent="CanvasLayer/DialogueBox/MarginContainer/VBoxContainer" unique_id=137329915]
 layout_mode = 2
