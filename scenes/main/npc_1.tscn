@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dpe7srsgpe6ka"]
 
 [ext_resource type="Script" uid="uid://cvu2anat47tow" path="res://scenes/main/npc_1.gd" id="1_33xwy"]
+[ext_resource type="AudioStream" uid="uid://dfyxh5wm3i38b" path="res://npcwalkkkk.wav" id="2_n0fau"]
 [ext_resource type="FontFile" uid="uid://km7x38y6dmfd" path="res://Fira_Code/FiraCode-VariableFont_wght.ttf" id="2_q4l45"]
 [ext_resource type="FontFile" uid="uid://cd44brf710yqq" path="res://Special_Elite/SpecialElite-Regular.ttf" id="3_n0fau"]
 
@@ -14,6 +15,10 @@ radius = 1.8364258
 
 [node name="NPC1" type="AnimatableBody3D" unique_id=1593936882]
 script = ExtResource("1_33xwy")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=740567839]
+stream = ExtResource("2_n0fau")
+volume_db = -23.563
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1040429773]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0652868, 0)
