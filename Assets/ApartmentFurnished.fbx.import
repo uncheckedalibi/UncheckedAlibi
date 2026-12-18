@@ -39,7 +39,121 @@ import_script/path=""
 materials/extract=0
 materials/extract_format=0
 materials/extract_path=""
-_subresources={}
+_subresources={
+"nodes": {
+"PATH:Apartment v8/Body1_001": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Door_Group/DoorFrame": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Door_Group_001/DoorFrame_001": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Door_Group_002/DoorFrame_002": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Light": {
+"import/skip_import": true
+},
+"PATH:bathroomMirror": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:bathroomSink": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:bathtub": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:bedSingle": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:cabinetBedDrawerTable": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:chair": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:chair_001": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:coatRackStanding": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:kitchenBar": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:kitchenBarEnd": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:kitchenBar_001": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:kitchenBar_002": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:kitchenBar_003": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:kitchenBar_004": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:kitchenBar_006": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:kitchenFridge": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:kitchenSink": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:lampRoundFloor": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:lampRoundFloor_001": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:lampWall": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:pottedPlant": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:table": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:toilet": {
+"generate/physics": true,
+"physics/shape_type": 2
+}
+}
+}
 fbx/importer=0
 fbx/allow_geometry_helper_nodes=false
 fbx/embedded_image_handling=1

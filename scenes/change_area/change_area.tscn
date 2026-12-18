@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dc7bmi3y13yp0"]
+
+[ext_resource type="Script" uid="uid://diekfj24dbrd6" path="res://Code/scripts/interactables/change_area.gd" id="1_yvfkx"]
+
+[node name="change_area" type="Area3D" unique_id=1552684273]
+script = ExtResource("1_yvfkx")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
