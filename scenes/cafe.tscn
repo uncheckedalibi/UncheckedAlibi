@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://cblo1atk3ji6b" path="res://Assets/Day3CafeFurnished.fbx" id="1_a6vgn"]
 [ext_resource type="PackedScene" uid="uid://ct46uu470d7fr" path="res://scenes/Player/player.tscn" id="2_de0wi"]
+[ext_resource type="PackedScene" uid="uid://dc7bmi3y13yp0" path="res://scenes/change_area/change_area.tscn" id="3_de0wi"]
 
 [sub_resource type="Sky" id="Sky_klfcy"]
 
@@ -9,6 +10,9 @@
 sky = SubResource("Sky_klfcy")
 ambient_light_source = 3
 ambient_light_color = Color(0.23314413, 0.26737225, 0.5792373, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a6y01"]
+size = Vector3(1, 0.19921875, 1.262207)
 
 [node name="Cafe" type="Node3D" unique_id=786255083]
 
@@ -85,3 +89,13 @@ omni_range = 1.25
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=59802480]
 environment = SubResource("Environment_a6y01")
+
+[node name="change_area" parent="." unique_id=1552684273 instance=ExtResource("3_de0wi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.287804, 0.4528799, -1.7817715)
+currentAreaType = 1
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="change_area" unique_id=215694339]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.40039063, 0.13110352)
+shape = SubResource("BoxShape3D_a6y01")
+
+[node name="Marker3D" type="Marker3D" parent="change_area" unique_id=993759776]
