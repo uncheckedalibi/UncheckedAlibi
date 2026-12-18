@@ -5,10 +5,16 @@ var window_move_speed: float = 400.0
 #connecting to the camera in the Player Scene
 @onready var camera = $Camera3D
 @onready var raycast = $Camera3D/InteractionRay
+@onready var footstep_player = get_node_or_null("AudioStreamPlayer3D")
 
 #defines with object is being interacted with
 var current_interactable = null
 var last_hovered_label = null
+
+# Footstep settings
+@export var step_distance: float = 1.5
+var distance_walked: float = 0.0
+var last_position: Vector3
 
 # constants (const)
 const MOUSE_SENSITIVITY = 0.002
@@ -21,6 +27,7 @@ const JUMP_VELOCITY = 4.5
 func _ready() -> void:
 	add_to_group("player")
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+	last_position = global_position
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("toggle_mouse_lock"):
@@ -53,7 +60,16 @@ func _physics_process(delta: float) -> void:
 		velocity.z = move_toward(velocity.z, 0, SPEED)
 	
 	#Basically just means that players can move around
-	move_and_slide()	
+	move_and_slide()
+	
+	# Track distance moved for footsteps
+	if is_on_floor() and velocity.length() > 0.2:
+		var moved = global_position.distance_to(last_position)
+		distance_walked += moved
+		if distance_walked >= step_distance:
+			play_footstep()
+			distance_walked = 0.0
+	last_position = global_position
 	
 	# allows users to use left and right arrow keys for rotating perspective
 	var input_direction: float = Input.get_axis("turn_left", "turn_right")
@@ -81,7 +97,12 @@ func _physics_process(delta: float) -> void:
 			_hide_old_label()
 	else:
 		_hide_old_label()
-		
+
+func play_footstep() -> void:
+	if footstep_player:
+		footstep_player.pitch_scale = randf_range(0.9, 1.1)
+		footstep_player.play()
+
 
 # User inputs
 func _input(event: InputEvent) -> void:
@@ -102,3 +123,11 @@ func _hide_old_label():
 	if last_hovered_label and is_instance_valid(last_hovered_label):
 		last_hovered_label.visible = false
 	last_hovered_label = null
+
+
+func _on_npc_1_dialogue_started() -> void:
+	pass # Replace with function body.
+
+
+func _on_npc_1_dialogue_ended() -> void:
+	pass # Replace with function body.

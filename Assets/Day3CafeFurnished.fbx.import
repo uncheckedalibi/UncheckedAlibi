@@ -3,7 +3,7 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://cblo1atk3ji6b"
+uid="uid://cw5gl5tjx06nu"
 path="res://.godot/imported/Day3CafeFurnished.fbx-c84088743c1307ac17e2459998cffd10.scn"
 
 [deps]
@@ -138,6 +138,7 @@ _subresources={
 }
 }
 }
+_subresources={}
 fbx/importer=0
 fbx/allow_geometry_helper_nodes=false
 fbx/embedded_image_handling=1

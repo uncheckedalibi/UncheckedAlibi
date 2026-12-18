@@ -3,13 +3,14 @@
 [ext_resource type="Script" uid="uid://ctiofqto4hgie" path="res://Code/scripts/player/player.gd" id="1_cyojo"]
 [ext_resource type="Texture2D" uid="uid://djp1ykgn68dec" path="res://Assets/MagnifyingGlassReticle.png" id="2_1kbk7"]
 [ext_resource type="Script" uid="uid://dxa4reurugq58" path="res://scenes/Player/recticle.gd" id="3_gqjuk"]
+[ext_resource type="AudioStream" uid="uid://d1elypa602xof" path="res://walkkkk.wav" id="4_c4h5g"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_klfcy"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_a6y01"]
 radius = 0.32177734
 
-[node name="Player" type="CharacterBody3D" unique_id=1239060641]
+[node name="Player" type="CharacterBody3D" unique_id=1239060641 groups=["player"]]
 script = ExtResource("1_cyojo")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2091652112]
@@ -42,3 +43,6 @@ grow_vertical = 2
 texture = ExtResource("2_1kbk7")
 script = ExtResource("3_gqjuk")
 reticle_transparency = 0.5
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=205727555]
+stream = ExtResource("4_c4h5g")
